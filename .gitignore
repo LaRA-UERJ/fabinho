@@ -1,0 +1,8 @@
+# Saídas de scripts e cópias de firmware (grandes e específicas de cada placa)
+dumps/*
+!dumps/.gitkeep
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
