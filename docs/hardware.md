@@ -65,6 +65,25 @@ não está carregado. Foi instalado junto com o root, em 2023.
 
 ## Pendências
 
+### Motor esquerdo quebrado (prioridade)
+
+O motor esquerdo do robô está quebrado. Até ser consertado, nenhum teste que
+movimente as rodas.
+
+- [ ] Confirmar qual é o motor: o da roda esquerda ou outro do lado esquerdo
+      (escova lateral).
+- [ ] Descrever o defeito: não gira, gira fraco, faz barulho, trava.
+- [ ] Com o robô desligado, medir com multímetro a resistência nos fios do motor
+      (circuito aberto = bobina ou fio rompido).
+- [ ] Conferir o conector e os fios entre o motor e a placa.
+- [ ] Trocar os conectores da roda esquerda e da direita: se o defeito mudar de lado,
+      o problema é na placa (driver do motor); se não mudar, é no motor.
+- [ ] Ver no status `0x15` se o encoder esquerdo (bytes `0x10–0x11`) muda quando a
+      roda é girada à mão.
+- [ ] Se for o motor: identificar o modelo e achar peça de reposição.
+
+### Outras
+
 - [ ] Ler a serigrafia do chip do quadrado azul (o kernel diz RTL8189ES) e da IMU.
 - [ ] Mapear os conectores da placa (rodas, escovas, ventoinha, lidar, para-choque).
 - [ ] Achar na placa os pads TX/RX do `ttyS2` (console de debug).
