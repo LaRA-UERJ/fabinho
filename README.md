@@ -31,7 +31,8 @@ Detalhes em [docs/hardware.md](docs/hardware.md).
 
 ```
 docs/
-  hardware.md        componentes, UARTs e partições da NAND
+  roteiro.md         plano da engenharia reversa, fase por fase
+  hardware.md        componentes, UARTs, partições da NAND e pendências
   firmware.md        sistema, processos de fábrica, root e bancada do professor
   conexao-usb.md     como acessar a placa pelo USB (ADB) e cuidados
   protocolo-gd32.md  protocolo serial SoC <-> GD32 (resumo do VacuumTiger)
@@ -47,7 +48,11 @@ dumps/               saídas dos scripts e cópias do firmware (não vão para o
 2. Ligue a placa no USB e confira: `adb devices` deve listar `20080411`.
 3. Rode `scripts/coletar_info.ps1` para salvar em `dumps/` as informações do sistema.
 
-Veja [docs/conexao-usb.md](docs/conexao-usb.md).
+Veja [docs/conexao-usb.md](docs/conexao-usb.md). O plano de trabalho está em
+[docs/roteiro.md](docs/roteiro.md).
+
+> **Atenção:** o motor esquerdo está quebrado. Nada de testes com as rodas até ele
+> ser consertado. Veja [as pendências](docs/hardware.md#pendências).
 
 ## Licença
 
